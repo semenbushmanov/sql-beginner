@@ -1,2 +1,2 @@
-# sql-beginner
+# SQL_beginner
 School21 educational project (SQL bootcamp - first day)
